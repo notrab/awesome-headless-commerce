@@ -107,6 +107,7 @@ A community curated list of headless commerce related APIs, products, and servic
 ## Payments
 
 - [Adyen](https://www.adyen.com) &mdash; Accept payments everywhere.
+- [Blokbay](https://blokbay.com/crypto-payment-gateway) &mdash; Non-custodial crypto payment API and plugins for WooCommerce, Magento, Shopware, PrestaShop, OpenCart and Odoo. Buyers pay in USDT, USDC, BTC, ETH or SOL straight to the merchant's wallet, 1% per payment.
 - [Braintree](https://www.braintreepayments.com) &mdash; The only payments platform that delivers PayPal, Venmo (in the US), credit and debit cards, and popular digital wallets.
 - [GriffNode](https://griffnode.com) &mdash; Non-custodial crypto payment gateway with a REST API and JS/Python/PHP SDKs. Accept BTC, ETH and USDT/USDC stablecoins straight to your own wallet, with no KYC and no chargebacks.
 - [MONEI](https://monei.com/) — European payment gateway with REST and GraphQL APIs. Accept cards, Bizum, PayPal, Apple Pay, Google Pay, SEPA, and BNPL. Prebuilt payment page and customizable UI components for headless checkout.
