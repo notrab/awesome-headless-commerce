@@ -218,3 +218,4 @@ A community curated list of headless commerce related APIs, products, and servic
 ## AI Commerce Protocols
 
 - [UCP JavaScript SDK](https://github.com/OmnixHQ/ucp-js-sdk) &mdash; Runtime-validated Zod schemas and TypeScript types for the Universal Commerce Protocol (UCP), auto-generated from the UCP JSON Schema spec. Covers checkout, orders, payments, fulfillment, discounts, catalog and cart. Available on [npm](https://www.npmjs.com/package/@omnixhq/ucp-js-sdk).
+- [Openbuy](https://github.com/borjasolerme/Openbuy) &mdash; Open-source TypeScript SDK that decides whether an AI agent can pay at your checkout. Reads Web Bot Auth, Visa Trusted Agent Protocol, Mastercard Agent Pay, ACP, AP2 and UCP into one decision, applies spending limits, asks the buyer when needed and signs a receipt for each payment. Your checkout and payment provider stay yours. Available on [npm](https://www.npmjs.com/package/@openbuy/merchant).
