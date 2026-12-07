@@ -122,6 +122,7 @@ A community curated list of headless commerce related APIs, products, and servic
 - [Openship](https://openship.org/) &mdash; Multi-channel fulfilment at scale
 - [Packrift Packaging Fit Lab](https://packrift.github.io/packaging-fit-lab/) &mdash; Open packaging-fit calculator for testing carton, mailer, and poly mailer scenarios in ecommerce fulfillment.
 - [CanWeShip](https://canweship.com/api-docs/) &mdash; Free, no-auth U.S. shipping guidance API with USPS, UPS, and FedEx preliminary checks and official source links.
+- [vics-bol-freight-fsc-audit-cli](https://github.com/hanzili/vics-bol-freight-fsc-audit-cli) &mdash; Zero-dependency, MIT-licensed offline Node.js CLI for VICS 17-digit BOL (GS1 Mod-10) generation/validation, PCF density and 2026 18-tier NMFC freight classes, DOE diesel FSC reconciliation, detention audits, and carrier overcharge dispute claims.
 
 ## Hosting and Deployment
 
