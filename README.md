@@ -162,6 +162,7 @@ A community curated list of headless commerce related APIs, products, and servic
 ## Analytics
 
 - [Fathom Analytics](https://usefathom.com) &mdash; Your website analytics should be simple, fast and privacy-focused.
+- [Hitsteps](https://apps.shopify.com/hitsteps-analytics) &mdash; Real-time web analytics for Shopify stores with live visitors, click heatmaps and sales funnels.
 - [Plausible](https://plausible.io) &mdash; Easy to use and privacy-friendly Google Analytics alternative.
 
 ## DAM
