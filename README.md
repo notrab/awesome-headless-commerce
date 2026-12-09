@@ -6,6 +6,7 @@ A community curated list of headless commerce related APIs, products, and servic
 
 ## Headless Platforms
 
+- [Basklee](https://basklee.com/en) &mdash; Hosted commerce platform with a visual storefront builder, seller dashboards for multi-vendor marketplaces, and a documented headless API for custom storefronts.
 - [Swell](https://www.swell.is) &mdash; Swell is the most powerful headless ecommerce platform for modern brands, startups, and agencies.
 - [commercelayer](https://commercelayer.io) &mdash; Headless Commerce for Global Brands.
 - [commercetools](https://commercetools.com) &mdash; The eCommerce Solution for Innovators and Visionaries.
