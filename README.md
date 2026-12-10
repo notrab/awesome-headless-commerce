@@ -98,6 +98,7 @@ A community curated list of headless commerce related APIs, products, and servic
 - [TaxJar](https://www.taxjar.com) &mdash; Sales Tax Compliance Made Effortless.
 - [TaxCloud](https://taxcloud.com) &mdash; Worry-Free Sales Tax.
 - [Avalara](https://www.avalara.com) &mdash; Simplify tax compliance with automation.
+- [AllRatesToday](https://allratestoday.com) &mdash; Exchange rate API with the official rates of 68 tax and customs authorities and 141 central banks, for VAT returns and customs values on foreign-currency orders.
 
 ## Fraud Prevention
 
