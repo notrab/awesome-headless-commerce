@@ -98,6 +98,7 @@ A community curated list of headless commerce related APIs, products, and servic
 - [TaxJar](https://www.taxjar.com) &mdash; Sales Tax Compliance Made Effortless.
 - [TaxCloud](https://taxcloud.com) &mdash; Worry-Free Sales Tax.
 - [Avalara](https://www.avalara.com) &mdash; Simplify tax compliance with automation.
+- [TradeBlock EU VAT Reverse Charge Checker](https://tradeblock.packdemo.com/eu-vat-reverse-charge-checker/) &mdash; Free client-side EU 27 plus EL and XI VAT syntax and Mod 97 validator, cross-border B2B reverse charge tax matrix simulator, and Directive 2006/112/EC Article 196 invoice wording generator for online stores.
 
 ## Fraud Prevention
 
