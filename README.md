@@ -98,6 +98,7 @@ A community curated list of headless commerce related APIs, products, and servic
 - [TaxJar](https://www.taxjar.com) &mdash; Sales Tax Compliance Made Effortless.
 - [TaxCloud](https://taxcloud.com) &mdash; Worry-Free Sales Tax.
 - [Avalara](https://www.avalara.com) &mdash; Simplify tax compliance with automation.
+- [au-gst-invoice-validator](https://github.com/jeremy665/au-gst-invoice-validator) - Open-source MIT Node.js validator for Australian ATO Modulus-89 ABN verification, mixed 10% GST and GST-free invoice line math, s 29-70 tax-invoice checks, and Xero/MYOB/Cin7 ERP reconciliation.
 
 ## Fraud Prevention
 
