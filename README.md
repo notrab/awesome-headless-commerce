@@ -120,6 +120,7 @@ A community curated list of headless commerce related APIs, products, and servic
 - [easypost](https://www.easypost.com) &mdash; Create labels in a few clicks and save up to 74% or use our modern Shipping API with tracking, address verification, and customs for USPS, FedEx, UPS, DHL, plus many more.
 - [lastscanned](https://lastscanned.com) &mdash; Package tracking API and MCP server across 549 parcel and ocean-container carriers, with webhooks and a free tier.
 - [Openship](https://openship.org/) &mdash; Multi-channel fulfilment at scale
+- [PackOpt](https://packopt.xyz) &mdash; Pure-Rust 3D cartonization, 2027 UPS/FedEx/USPS/EU carrier DIM-weight rating, Pallet Ti-Hi, Zebra ZPL slips, and EU PPWR Art. 24 compliance REST API (OpenAPI 3.1) and Remote MCP server with a free developer tier.
 - [Packrift Packaging Fit Lab](https://packrift.github.io/packaging-fit-lab/) &mdash; Open packaging-fit calculator for testing carton, mailer, and poly mailer scenarios in ecommerce fulfillment.
 - [CanWeShip](https://canweship.com/api-docs/) &mdash; Free, no-auth U.S. shipping guidance API with USPS, UPS, and FedEx preliminary checks and official source links.
 
