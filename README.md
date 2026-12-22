@@ -153,6 +153,7 @@ A community curated list of headless commerce related APIs, products, and servic
 - [customer.io](https://customer.io) &mdash; Build your dream messaging workflows.
 - [Resend](https://resend.com) &mdash; Email for developers.
 - [Nuntly](https://nuntly.com) &mdash; Developer-First Email Platform.
+- [SmartyTap by Chargezen](https://chargezen.com/smartytap) &mdash; Unlimited-contact email, SMS, forms, transactional API, and hosted MCP.
 
 ## Reviews
 
