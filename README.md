@@ -110,6 +110,7 @@ A community curated list of headless commerce related APIs, products, and servic
 - [Braintree](https://www.braintreepayments.com) &mdash; The only payments platform that delivers PayPal, Venmo (in the US), credit and debit cards, and popular digital wallets.
 - [GriffNode](https://griffnode.com) &mdash; Non-custodial crypto payment gateway with a REST API and JS/Python/PHP SDKs. Accept BTC, ETH and USDT/USDC stablecoins straight to your own wallet, with no KYC and no chargebacks.
 - [MONEI](https://monei.com/) — European payment gateway with REST and GraphQL APIs. Accept cards, Bizum, PayPal, Apple Pay, Google Pay, SEPA, and BNPL. Prebuilt payment page and customizable UI components for headless checkout.
+- [NOWPayments](https://nowpayments.io) &mdash; Crypto payment gateway with a REST API, invoices, widgets and plugins. Accepts 300+ coins, including fast fee-free ones such as [Nano (XNO)](https://nowpayments.io/supported-coins/xno-payments), with automatic conversion.
 - [Stripe](https://stripe.com) &mdash; Online payment processing for internet businesses.
 
 ## Shipping and Fulfillment
