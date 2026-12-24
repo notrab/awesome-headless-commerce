@@ -92,6 +92,7 @@ A community curated list of headless commerce related APIs, products, and servic
 - [Constructor.io](https://constructor.io) &mdash; Enterprise Product Discovery, Tailor-Made for eCommerce.
 - [Algolia](https://www.algolia.com) &mdash; Create cutting-edge UX for web, apps & ecommerce.
 - [Meilisearch](https://www.meilisearch.com/) &mdash; An open-source, lightning-fast, and hyper-relevant search engine that fits effortlessly into your apps, websites, and workflow.
+- [Firecrawl](https://firecrawl.dev) - Live web Search, Scrape, and Monitor turning product pages and storefronts into clean Markdown or structured data, paired with retail pricing, catalog, and marketplace data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/retail).
 
 ## Tax
 
