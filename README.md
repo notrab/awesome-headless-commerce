@@ -42,6 +42,7 @@ A community curated list of headless commerce related APIs, products, and servic
 - [Foxy](https://foxy.io) &mdash; Foxy’s hosted cart & payment page allow you to sell anything, using your existing website or platform.
 - [Rally](https://rallyon.com) &mdash; A better, more profitable checkout for your brand.
 - [HonorBox](https://honorboxx.github.io/honorbox/) &mdash; Open source checkout and fulfillment for digital products using only Stripe Payment Links and GitHub, with no server or platform fee.
+- [PlatformDTC](https://platformdtc.com) &mdash; Checkout-first commerce for DTC brands: a hosted checkout on your own domain, no plan fee (2.9% + $0.30 per card sale), and an MCP server so your own agent can run products, orders and subscriptions. ([Demo store](https://guinta-s-shop.myshopquantum.ai/))
 
 ## Subscriptions
 
