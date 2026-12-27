@@ -111,6 +111,7 @@ A community curated list of headless commerce related APIs, products, and servic
 - [GriffNode](https://griffnode.com) &mdash; Non-custodial crypto payment gateway with a REST API and JS/Python/PHP SDKs. Accept BTC, ETH and USDT/USDC stablecoins straight to your own wallet, with no KYC and no chargebacks.
 - [MONEI](https://monei.com/) — European payment gateway with REST and GraphQL APIs. Accept cards, Bizum, PayPal, Apple Pay, Google Pay, SEPA, and BNPL. Prebuilt payment page and customizable UI components for headless checkout.
 - [Stripe](https://stripe.com) &mdash; Online payment processing for internet businesses.
+- [Stripe Fee Calculator](https://stripe-fee-calculator-six.vercel.app/) &mdash; Free calculator for Stripe fees and net payout, including international, currency conversion, manually entered and ACH rates, plus reverse charge-to-net math.
 
 ## Shipping and Fulfillment
 
