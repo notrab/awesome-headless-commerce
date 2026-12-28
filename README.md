@@ -208,6 +208,8 @@ A community curated list of headless commerce related APIs, products, and servic
 - [GitHub Pages Storefront Starter](https://duct-tape2.github.io/github-pages-storefront-starter/) &mdash; MIT GitHub Pages template and checker for launching a small static storefront with payment links and public-safe buyer workflows.
 - [Svelte Commerce](https://github.com/itswadesh/svelte-commerce) &mdash; Open-source (MIT) SvelteKit storefront with connector packages for 26 commerce backends, including Vendure, Medusa, Shopify and WooCommerce.
 - [Astro AI Shop](https://github.com/fengyiqicoder/astro-ai-shop) &mdash; MIT Astro store theme with products as Markdown files, Stripe Payment Links checkout and a product question box, with no backend.
+- [Daffodil](https://github.com/graycoreio/daffodil) &mdash; Build complex Ecommerce store frontends and connect to any backend. Open-source (MIT) Angular library with drivers for Magento and Shopify.
+- [create-ecommerce-app](https://github.com/graycoreio/create-ecommerce-app) &mdash; Open-source (MIT) Angular storefront starter generated from Daffodil. Runs on demo data, and connects to Magento or Shopify.
 
 ## Static Site Generators
 
