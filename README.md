@@ -95,6 +95,8 @@ A community curated list of headless commerce related APIs, products, and servic
 
 ## Tax
 
+- [Amazon Seller VAT & EU/UK Tax Auditor](https://amazon-vat.metamirror.club/) &mdash; Local-first Chrome extension and [MIT CLI release](https://github.com/ldc861117/amazon-vat-auditor-site/releases/tag/v1.1.4) for Pan-EU OSS/IOSS €150 split checks, UK PVA/C79 import VAT separation, year-end settlement cut-off, and multi-store `DATEV/Xero` tax-advisor handoff exception dossiers.
+- [Coupang Seller VAT Reconciler](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb) &mdash; Browser-local Chrome extension and [MIT CLI release](https://github.com/ldc861117/coupang-reconciler-site/releases/tag/v1.3.2) for Coupang Wing/Rocket Growth 2026H2 Hometax VAT reconciliation, zero-rated export & non-deductible input tax checks, and multi-store `세무대리인` handoff exception dossiers.
 - [TaxJar](https://www.taxjar.com) &mdash; Sales Tax Compliance Made Effortless.
 - [TaxCloud](https://taxcloud.com) &mdash; Worry-Free Sales Tax.
 - [Avalara](https://www.avalara.com) &mdash; Simplify tax compliance with automation.
