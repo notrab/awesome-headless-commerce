@@ -171,6 +171,7 @@ A community curated list of headless commerce related APIs, products, and servic
 ## OMS
 
 - [Orderhive](https://www.orderhive.com) &mdash; Automate every step of your business.
+- [WareRushAI](https://warerushai.com/solutions/b2b-wholesale-marketplace) &mdash; Headless-ready omnichannel OMS and WRA B2B Wholesale Marketplace connecting suppliers, 30+ storefronts, and 165+ Mirakl marketplaces with real-time stock allocation.
 
 ## Support
 
