@@ -186,6 +186,7 @@ A community curated list of headless commerce related APIs, products, and servic
 
 - [Alloy](https://runalloy.com) &mdash; Alloy Automation is a no-code tool for ecommerce brands to automate operational workflows.
 - [API2Cart](https://api2cart.com) &mdash; Connect and Work with 40+ eCommerce Platforms through One API Integration.
+- [shopify-csv-preflight](https://github.com/ww1049282751/shopify-csv-preflight) &mdash; Zero-dependency open-source (MIT) CLI preflight validator for Shopify and WooCommerce supplier CSVs, catching Excel scientific-notation barcodes, European comma decimals, UTF-8 BOM drift, and variant handle conflicts before import.
 - [Stitchlabs](https://www.stitchlabs.com) &mdash; Manage your operations all in one place with Stitch.
 
 ## Content Federation
