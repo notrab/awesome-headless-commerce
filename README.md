@@ -98,6 +98,7 @@ A community curated list of headless commerce related APIs, products, and servic
 - [TaxJar](https://www.taxjar.com) &mdash; Sales Tax Compliance Made Effortless.
 - [TaxCloud](https://taxcloud.com) &mdash; Worry-Free Sales Tax.
 - [Avalara](https://www.avalara.com) &mdash; Simplify tax compliance with automation.
+- [Crisplo US Tariff Auditor](https://crisplo.com/free-us-tariff-audit) &mdash; Browser-local US carrier duty/tax invoice auditor (DHL, FedEx, UPS, Shopify CSV) that separates statutory customs duty from carrier brokerage fees.
 
 ## Fraud Prevention
 
