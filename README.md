@@ -118,6 +118,7 @@ A community curated list of headless commerce related APIs, products, and servic
 - [ShipEngine](https://www.shipengine.com) &mdash; Discover the new standard in multi-carrier shipping and logistics.
 - [Shippo](https://goshippo.com) &mdash; The absolute best rates from top carriers and everything you need for professional shipping in one place.
 - [easypost](https://www.easypost.com) &mdash; Create labels in a few clicks and save up to 74% or use our modern Shipping API with tracking, address verification, and customs for USPS, FedEx, UPS, DHL, plus many more.
+- [EU Packaging EPR Toolkit](https://github.com/ww1049282751/eu-packaging-epr-toolkit) &mdash; Zero-dependency MIT-licensed Node.js & Python CLI plus 5 open JSON reference datasets (EU 97/129/EC packaging codes, Germany ZSVR LUCID, EU-27 EPR thresholds, PPWR milestones) for e-commerce shipping packaging weight reporting.
 - [lastscanned](https://lastscanned.com) &mdash; Package tracking API and MCP server across 549 parcel and ocean-container carriers, with webhooks and a free tier.
 - [Openship](https://openship.org/) &mdash; Multi-channel fulfilment at scale
 - [Packrift Packaging Fit Lab](https://packrift.github.io/packaging-fit-lab/) &mdash; Open packaging-fit calculator for testing carton, mailer, and poly mailer scenarios in ecommerce fulfillment.
