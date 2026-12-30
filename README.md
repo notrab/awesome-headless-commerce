@@ -163,6 +163,7 @@ A community curated list of headless commerce related APIs, products, and servic
 
 - [Fathom Analytics](https://usefathom.com) &mdash; Your website analytics should be simple, fast and privacy-focused.
 - [Plausible](https://plausible.io) &mdash; Easy to use and privacy-friendly Google Analytics alternative.
+- [meta-ad-library-brief-kit](https://github.com/ww1049282751/meta-ad-library-brief-kit) &mdash; Zero-dependency MIT CLI toolkit that unwraps Meta Ad Library redirects and converts public CSV/JSON ad exports into Markdown and Notion creative briefs.
 
 ## DAM
 
