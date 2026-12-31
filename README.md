@@ -98,6 +98,7 @@ A community curated list of headless commerce related APIs, products, and servic
 - [TaxJar](https://www.taxjar.com) &mdash; Sales Tax Compliance Made Effortless.
 - [TaxCloud](https://taxcloud.com) &mdash; Worry-Free Sales Tax.
 - [Avalara](https://www.avalara.com) &mdash; Simplify tax compliance with automation.
+- [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) &mdash; Free per-country EU packaging EPR registration costs (Germany, France, Spain, Austria, Italy) for stores shipping into the EU.
 
 ## Fraud Prevention
 
