@@ -177,6 +177,7 @@ A community curated list of headless commerce related APIs, products, and servic
 - [Intercom](https://www.intercom.com) &mdash; The Business Messenger you and your customers will love
 - [Zendesk](https://www.zendesk.com) &mdash; Zendesk makes customer service better. We build software to meet customer needs, set your team up for success, and keep your business in sync.
 - [HelpScout](https://www.helpscout.com) &mdash; An all-in-one customer service platform that helps you balance everything your customers need to be happy.
+- [QuatroChat](https://quatrochat.com) &mdash; Free live chat widget and shared team inbox for online stores, with optional AI replies.
 
 ## Address Verification
 
